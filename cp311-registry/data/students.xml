@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF" standalone="yes"?>
+<!DOCTYPE students [ 
+  <!ELEMENT students (student+)>
+  <!ELEMENT student (reg_no, full_name, email, programme, year_of_study?, reserach_area?, courses)>
+  <!ATTLIST student type (undergraduate|postgraduate) #REQUIRED>
+  <!ELEMENT reg_no (#PCDATA)>
+  <!ELEMENT full_name (#PCDATA)>
+  <!ELEMENT email (#PCDATA)>
+  <!ELEMENT programme (#PCDATA)>
+  <!ELEMENT year_of_study (#PCDATA)>
+  <!ELEMENT reserach_area (#PCDATA)>
+  <!ELEMENT courses (course+)>
+  <!ELEMENT course (#PCDATA)>
+
+]> 
+
+<students>
+    <student type="undergraduate">
+        <reg_no>T23-301</reg_no>
+        <full_name>Juma Hassan</full_name>
+        <email>juma.hassan@udom.ac.tz</email>
+        <programme>BSc Software Engineering</programme>
+        <year_of_study>4</year_of_study>
+        <courses>
+            <course>CP 311</course>
+            <course>TN 316</course>
+            <course>CS 312</course>
+        </courses>
+    </student>
+
+    <student type="postgraduate">
+        <reg_no>PG25-302</reg_no>
+        <full_name>Zainab Omar</full_name>
+        <email>zainab.omar@udom.ac.tz</email>
+        <programme>MSc Data Science</programme>
+        <research_area>Machine Learning in Healthcare</research_area>
+        <courses>
+            <course>DS 601</course>
+            <course>DS 605</course>
+        </courses>
+    </student>
+</students>
